@@ -1,5 +1,4 @@
-numero= input('primeiro numero')
-numero2= input('segundo numero')
-resultado = a soma é numero + numero2
-
-
+numero = int(input('primeiro numero: '))
+numero2 = int(input('segundo numero: '))
+resultado = numero + numero2
+print('a soma é', resultado)
